@@ -1,1 +1,16 @@
+plugins {
+    id 'com.android.application'
+}
 
+android {
+    namespace 'com.aiwolfie.v10'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.aiwolfie.v10'
+        minSdk 23
+        targetSdk 35
+        versionCode 10
+        versionName '10.0'
+    }
+}
